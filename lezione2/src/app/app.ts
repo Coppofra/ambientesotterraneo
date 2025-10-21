@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component,  Input,   signal } from '@angular/core';
 import { Componente1 } from './componente1/componente1';
 import { Esercizio1 } from './esercizio1/esercizio1';
 import { Esercizio2 } from './esercizio2/esercizio2';
@@ -12,5 +12,5 @@ import { Esercizio3 } from './esercizio3/esercizio3';
   styleUrls: ['./app.css']
 })
 export class App {
-  protected readonly title = signal('lezione2');
+  x = "ciao"
 }
