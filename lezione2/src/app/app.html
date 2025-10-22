@@ -6,6 +6,11 @@
     <esercizio1></esercizio1>
   </section>
 
+  <!-- mostra il conteggio dei post effettivamente visualizzati dopo esercizio1 -->
+  <div class="mb-3">
+    Post visualizzati: {{ visiblePosts.length }}
+  </div>
+
   <section class="mb-4">
     <h2>Esercizio 2 - *ngFor</h2>
     <esercizio2></esercizio2>
@@ -22,3 +27,13 @@
 <app-componente1 [testo] = "x"> </app-componente1>
 
 </div>
+
+<!-- mostra il messaggio solo quando l'array originale è vuoto -->
+<div *ngIf="posts.length === 0">Nessun post disponibile</div>
+
+<!-- iterazione sui post filtrati: nasconde quelli con testo > 20 caratteri -->
+<app-post
+  *ngFor="let p of visiblePosts"
+  [titolo]="p.titolo"
+  [testo]="p.testo">
+</app-post>
